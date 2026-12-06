@@ -1,5 +1,6 @@
 {
-  "latest": "0.4.0",
+  "latest": "0.4.1",
   "min": "0.0.0",
-  "note": "벨카르 업데이트 확인(UpdateCheck.cs). latest = Android 최신(iOS 는 App Store 조회가 우선), min 미만은 업데이트 필수. 출시 때 latest 를 올린다."
+  "freeSince": "2026-12-05T00:00:00Z",
+  "note": "벨카르 업데이트 확인(UpdateCheck.cs). latest = Android 최신(iOS 는 App Store 조회가 우선), min 미만은 업데이트 필수. 출시 때 latest 를 올린다. freeSince = 무료 전환 시각(Ownership.cs, 이 시각 전에 받은 사람은 구매자)."
 }
